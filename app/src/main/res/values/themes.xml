@@ -1,0 +1,8 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="Base.Theme.LiquidacionSueldo" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/azul_principal</item>
+    </style>
+
+    <style name="Theme.LiquidacionSueldo" parent="Base.Theme.LiquidacionSueldo" />
+</resources>

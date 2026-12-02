@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Liquidación de Sueldo</string>
+    <string name="titulo_pantalla">Liquidación de Sueldo</string>
+
+    <string name="label_nombre">Nombre del trabajador</string>
+    <string name="label_sueldo_bruto">Sueldo bruto imponible ($)</string>
+    <string name="label_anios_servicio">Años de servicio</string>
+
+    <string name="btn_calcular">Calcular</string>
+    <string name="btn_limpiar">Limpiar</string>
+
+    <string name="titulo_resultados">Resultado de la liquidación</string>
+    <string name="nota_privacidad">Los datos se procesan solo en este dispositivo y no se guardan.</string>
+
+    <string name="res_trabajador">Trabajador: %1$s</string>
+    <string name="res_sueldo_bruto">Sueldo bruto: %1$s</string>
+    <string name="res_bonificacion">Bonificación: %1$s</string>
+    <string name="res_descuentos">Total descuentos (AFP %1$s + Salud %2$s): %3$s</string>
+    <string name="res_sueldo_liquido">Sueldo líquido: %1$s</string>
+
+    <string name="res_trabajador_vacio">Trabajador: -</string>
+    <string name="res_sueldo_bruto_vacio">Sueldo bruto: $0</string>
+    <string name="res_bonificacion_vacio">Bonificación: $0</string>
+    <string name="res_descuentos_vacio">Total descuentos: $0</string>
+    <string name="res_sueldo_liquido_vacio">Sueldo líquido: $0</string>
+</resources>
